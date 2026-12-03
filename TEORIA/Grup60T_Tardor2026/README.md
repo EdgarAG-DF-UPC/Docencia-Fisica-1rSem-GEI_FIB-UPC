@@ -23,3 +23,14 @@
     2.7 Superposició de senyals i Amplada de banda (Sèries de Fourier)
     2.8 Ressonància
     2.9 Circuits Filtres
+    
+## **Tema 3**: ELECTRÒNICA i PORTES LÒGIQUES
+    3.1 Estructura electrònica dels àtoms
+    3.2 Teoria de la conducció: metalls, aïllants, semiconductors
+    3.3 Díode d’unió p-n: rectificador de corrent i portes lògiques
+    3.4 Díode emissor de llum (LED)
+    3.5 Díode Zener: limitador de tensió
+    3.6 Transistors MOSFET d’enriquiment. Portes lògiques
+    3.7 Inversor CMOS
+    3.8 Retard i potència en circuits digitals
+    3.9 Lògica CMOS
